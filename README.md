@@ -35,7 +35,9 @@
 <div align="center">
 ｓｈｅ/ｈｅｒ/ａｎｙ </div>
 <div align="center">
-ＩＮＦＰ ＥＩＩ ＬＥＦＶ ６ｗ７ , ｓｐ６ｓｏ３ｓｐ９ , ｍｅｌ </div>
+ＩＮＦＰ ＥＩＩ ＬＥＦＶ
+<div align="center">
+６ｗ７ , ｓｐ６ｓｏ３ｓｐ９ , ｍｅｌ </div>
 <div align="center">
 ｒｕｓ/ｅｎｇ/ｓｐａ </div>
 
