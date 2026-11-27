@@ -29,17 +29,15 @@
 
 &nbsp;
 <div align="center">
-Ｍａｎｇｌｅ </div>
+𝗠𝗮𝗻𝗴𝗹𝗲 </div>
 <div align="center">
-０７/０４ ２０ ｙ.ｏ </div>
+𝟎𝟕/𝟎𝟒 𝟐𝟎 𝘆.𝗼 </div>
 <div align="center">
-ｓｈｅ/ｈｅｒ/ａｎｙ </div>
+𝘀𝗵𝗲/𝗵𝗲𝗿/𝗮𝗻𝘆 </div>
 <div align="center">
-ＩＮＦＰ ＥＩＩ ＬＥＦＶ
+𝗜𝗡𝗙𝗣 𝗘𝗜𝗜 𝗟𝗘𝗙𝗩 𝘀𝗽𝟔𝘀𝗼𝟑𝘀𝗽𝟗 𝟔𝘄𝟕 </div>
 <div align="center">
-６ｗ７ , ｓｐ６ｓｏ３ｓｐ９ , ｍｅｌ </div>
-<div align="center">
-ｒｕｓ/ｅｎｇ/ｓｐａ </div>
+𝗿𝘂𝘀/𝗲𝗻𝗴/𝘀𝗽𝗮 </div>
 
 &nbsp;
 <div align="center">
