@@ -65,7 +65,7 @@
 
 &nbsp;
 <div align="center">
-𝒟𝒩𝐼: <a href="https://dni-criteria.carrd.co/">ʙᴀsɪᴄ ᴅɴɪ ᴄʀɪᴛᴇʀɪᴀ</a>, ʜᴇᴛᴇʀᴏᴘʜᴏʙɪᴄ, -14 ʏ.ᴏ, ᴅᴀʀᴋsʜɪᴘᴘᴇʀs, ᴘʀᴏsʜɪᴘᴘᴇʀs, ᴇx ꜰʀɪᴇɴᴅs ᴏʀ ᴘᴀʀᴛɴᴇʀs, ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋᴇʀs.
+꒰ᐢ. .ᐢ꒱ྀི₊ ˚. ⊹ 𝒟𝒩𝐼: <a href="https://dni-criteria.carrd.co/">ʙᴀsɪᴄ ᴅɴɪ ᴄʀɪᴛᴇʀɪᴀ</a>, ʜᴇᴛᴇʀᴏᴘʜᴏʙɪᴄ, -14 ʏ.ᴏ, ᴅᴀʀᴋsʜɪᴘᴘᴇʀs, ᴘʀᴏsʜɪᴘᴘᴇʀs, ᴇx ꜰʀɪᴇɴᴅs ᴏʀ ᴘᴀʀᴛɴᴇʀs, ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋᴇʀs.
 
 &nbsp;
 <div align="center">
