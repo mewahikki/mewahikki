@@ -1,7 +1,7 @@
 <div aligh="center">
 
 ![](https://yhype.me/github/profile-repositories?period=30d&granularity=day)
-![](https://komarev.com/ghpvc/?username=mewahikk&color=ff69b4)
+![](https://komarev.com/ghpvc/?username=mewahikk&color=ff69b4&style=for-the-badge&label=PROFILE+KITTENS&abbreviated=true)
 <div align="center">
 &nbsp;
 <div aligh="center">
