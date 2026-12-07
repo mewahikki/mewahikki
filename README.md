@@ -1,4 +1,10 @@
 <div aligh="center">
+
+![](https://yhype.me/github/profile-repositories?period=30d&granularity=day)
+![](https://komarev.com/ghpvc/?username=mewahikk&color=ff69b4)
+<div align="center">
+&nbsp;
+<div aligh="center">
 <img width="900" height="500" src="58343084672050d45aa757caca4970e3.jpg"</div>
 &nbsp;
 <div align="center">
